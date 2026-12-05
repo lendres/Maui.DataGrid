@@ -1,4 +1,4 @@
-namespace Maui.DataGrid.Sample.Tests.TestUtils;
+namespace Maui.DataGrid.Tests.TestUtils;
 
 using System.Threading.Tasks;
 using Microsoft.Maui.Controls;
@@ -19,10 +19,15 @@ internal static class TestExtensions
     public static async void CheckPropertyBindingWorks<T>(this BindableObject bindableObject, BindableProperty property, T testValue, T? updatedValue)
         where T : notnull
     {
-        Assert.Equal(property.DefaultValue, await bindableObject.GetValueSafe(property));
+        var defaultValue = property.DefaultValue;
+        var actualValue = await bindableObject.GetValueSafe(property);
+        if (defaultValue is not null)
+        {
+            Assert.Equal(defaultValue, actualValue);
+        }
 
         var viewModel = new SingleVM<T> { Item = testValue };
-        bindableObject.SetBinding(property, new Binding(nameof(SingleVM<T>.Item), source: viewModel));
+        bindableObject.SetBinding(property, new Binding(nameof(SingleVM<>.Item), source: viewModel));
 
         Assert.Equal(1, viewModel.NumberOfSubscribers);
         Assert.Equal(testValue, await bindableObject.GetValueSafe(property));

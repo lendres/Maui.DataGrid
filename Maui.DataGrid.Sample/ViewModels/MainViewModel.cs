@@ -4,11 +4,14 @@ using System.Collections.Immutable;
 using System.Collections.ObjectModel;
 using System.Diagnostics;
 using CommunityToolkit.Maui.Core.Extensions;
-using CommunityToolkit.Maui.Views;
+using CommunityToolkit.Maui.Extensions;
 using Maui.DataGrid.Sample.Models;
 using Maui.DataGrid.Sample.Utils;
 
-internal sealed class MainViewModel : ViewModelBase
+/// <summary>
+/// View model backing the main sample page.
+/// </summary>
+internal sealed partial class MainViewModel : ViewModelBase
 {
     public MainViewModel()
     {
