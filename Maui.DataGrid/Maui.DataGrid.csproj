@@ -49,8 +49,8 @@
       <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
   </ItemGroup>
-  <Target Name="RunPostBuildEventAfterPack" AfterTargets="Pack"
-          Condition="'$(Configuration)' == 'Release' and '$(OS)' == 'Windows_NT' and '$(SkipLocalNuGetCopy)' != 'true'">
+
+  <Target Name="RunPostBuildEventAfterPack" AfterTargets="Pack" Condition="'$(Configuration)' == 'Release' and '$(SkipLocalNuGetCopy)' != 'true'">
     <Exec Command="call &quot;$(MSBuildProjectDirectory)\Publishing\copy-nuget.bat&quot; &quot;$(MSBuildProjectDirectory)&quot;" />
   </Target>
 
