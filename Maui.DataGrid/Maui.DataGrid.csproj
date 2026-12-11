@@ -20,7 +20,7 @@
     <PackageRequireLicenseAcceptance>True</PackageRequireLicenseAcceptance>
     <PackageReadmeFile>README.md</PackageReadmeFile>
     <AssemblyVersion>4.0.0.6</AssemblyVersion>
-    <Version>4.0.6</Version>
+    <Version>4.0.7-local.1</Version>
   </PropertyGroup>
 
   <!-- Package Validation Settings -->
@@ -49,4 +49,9 @@
       <ExcludeAssets>runtime</ExcludeAssets>
     </PackageReference>
   </ItemGroup>
+  <Target Name="RunPostBuildEventAfterPack" AfterTargets="Pack"
+          Condition="'$(Configuration)' == 'Release' and '$(OS)' == 'Windows_NT' and '$(SkipLocalNuGetCopy)' != 'true'">
+    <Exec Command="call &quot;$(MSBuildProjectDirectory)\Publishing\copy-nuget.bat&quot; &quot;$(MSBuildProjectDirectory)&quot;" />
+  </Target>
+
 </Project>

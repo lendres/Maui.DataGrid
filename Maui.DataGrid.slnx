@@ -8,6 +8,9 @@
     <File Path="README.md" />
     <File Path="stylecop.json" />
   </Folder>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
   <Project Path="Maui.DataGrid.Sample/Maui.DataGrid.Sample.csproj">
     <Deploy />
   </Project>
