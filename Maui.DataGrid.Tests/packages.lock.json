@@ -161,7 +161,7 @@
       "Microsoft.Maui.Controls.Build.Tasks": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "nlx1MNJ0cilK96Ms5XV2lMv1d5Re35USbsH+TueRnyl2b8dHmPWX4BweWMFduZ+6UMZx0nVBXfVmVQOUzN6Czw==",
+        "contentHash": "+7Jg5SjRq0FvZLI2fT7HqLA01D+iywvYqFcCdJiYUO3GHh6EdQczyBvdDBjxd40OBK+taJp81ttNy/6mTYxMpQ==",
         "dependencies": {
           "Microsoft.Maui.Controls.Core": "10.0.110",
           "Microsoft.Maui.Controls.Xaml": "10.0.110"
@@ -219,7 +219,7 @@
       "Microsoft.Maui.Resizetizer": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "9bZazYscLysSfLG5Wg1nxiY8JgcfZbsnHVE+jvdGALPCWV8tdCRyIpjtE2PSrv+TG/TF32pc9DsmX/exD21AWg=="
+        "contentHash": "8b911sZEcqcQcJbtUaeaPJSkg+9tIbJ1Wz2s9UY13eqZFAeCgqOQbb/03kdlaV7cRTU/shS1ot52+536mlsp/g=="
       },
       "Microsoft.TestPlatform.ObjectModel": {
         "type": "Transitive",

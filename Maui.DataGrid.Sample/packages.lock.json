@@ -32,9 +32,9 @@
       },
       "Microsoft.NET.ILLink.Tasks": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "u0WnRcZgBZYHlVFpbe/3Adpmb9rmNJ8/fmEwqc/xjB7fFppq+gfaLJd3Sdaw+J02zV0eP/T9dneQ3Dv5jWw6bw=="
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "Q9Ipt6b/cL2Kf6bxu432xjUUccvzBcsUq/4Ki8a+ZcDvs2Vz4U4jmVzt/iOKfFooEXmiLS4NQPgp/GmOny8y/Q=="
       },
       "StyleCop.Analyzers": {
         "type": "Direct",
@@ -156,7 +156,7 @@
       "Microsoft.Maui.Controls.Build.Tasks": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "nlx1MNJ0cilK96Ms5XV2lMv1d5Re35USbsH+TueRnyl2b8dHmPWX4BweWMFduZ+6UMZx0nVBXfVmVQOUzN6Czw==",
+        "contentHash": "+7Jg5SjRq0FvZLI2fT7HqLA01D+iywvYqFcCdJiYUO3GHh6EdQczyBvdDBjxd40OBK+taJp81ttNy/6mTYxMpQ==",
         "dependencies": {
           "Microsoft.Maui.Controls.Core": "10.0.110",
           "Microsoft.Maui.Controls.Xaml": "10.0.110"
@@ -227,7 +227,7 @@
       "Microsoft.Maui.Resizetizer": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "9bZazYscLysSfLG5Wg1nxiY8JgcfZbsnHVE+jvdGALPCWV8tdCRyIpjtE2PSrv+TG/TF32pc9DsmX/exD21AWg=="
+        "contentHash": "8b911sZEcqcQcJbtUaeaPJSkg+9tIbJ1Wz2s9UY13eqZFAeCgqOQbb/03kdlaV7cRTU/shS1ot52+536mlsp/g=="
       },
       "StyleCop.Analyzers.Unstable": {
         "type": "Transitive",
@@ -1268,10 +1268,9 @@
     "net10.0-android36.0/android-arm64": {},
     "net10.0-android36.0/android-x64": {},
     "net10.0-android36.0/iossimulator-x64": {},
-    "net10.0-android36.0/maccatalyst-arm64": {},
     "net10.0-android36.0/maccatalyst-x64": {},
     "net10.0-android36.0/win-x64": {},
-    "net10.0-ios27.2": {
+    "net10.0-ios27.3": {
       "CommunityToolkit.Maui": {
         "type": "Direct",
         "requested": "[15.0.1, )",
@@ -1302,9 +1301,9 @@
       },
       "Microsoft.NET.ILLink.Tasks": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "u0WnRcZgBZYHlVFpbe/3Adpmb9rmNJ8/fmEwqc/xjB7fFppq+gfaLJd3Sdaw+J02zV0eP/T9dneQ3Dv5jWw6bw=="
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "Q9Ipt6b/cL2Kf6bxu432xjUUccvzBcsUq/4Ki8a+ZcDvs2Vz4U4jmVzt/iOKfFooEXmiLS4NQPgp/GmOny8y/Q=="
       },
       "StyleCop.Analyzers": {
         "type": "Direct",
@@ -1418,7 +1417,7 @@
       "Microsoft.Maui.Controls.Build.Tasks": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "nlx1MNJ0cilK96Ms5XV2lMv1d5Re35USbsH+TueRnyl2b8dHmPWX4BweWMFduZ+6UMZx0nVBXfVmVQOUzN6Czw==",
+        "contentHash": "+7Jg5SjRq0FvZLI2fT7HqLA01D+iywvYqFcCdJiYUO3GHh6EdQczyBvdDBjxd40OBK+taJp81ttNy/6mTYxMpQ==",
         "dependencies": {
           "Microsoft.Maui.Controls.Core": "10.0.110",
           "Microsoft.Maui.Controls.Xaml": "10.0.110"
@@ -1476,7 +1475,7 @@
       "Microsoft.Maui.Resizetizer": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "9bZazYscLysSfLG5Wg1nxiY8JgcfZbsnHVE+jvdGALPCWV8tdCRyIpjtE2PSrv+TG/TF32pc9DsmX/exD21AWg=="
+        "contentHash": "8b911sZEcqcQcJbtUaeaPJSkg+9tIbJ1Wz2s9UY13eqZFAeCgqOQbb/03kdlaV7cRTU/shS1ot52+536mlsp/g=="
       },
       "StyleCop.Analyzers.Unstable": {
         "type": "Transitive",
@@ -1487,13 +1486,12 @@
         "type": "Project"
       }
     },
-    "net10.0-ios27.2/android-arm64": {},
-    "net10.0-ios27.2/android-x64": {},
-    "net10.0-ios27.2/iossimulator-x64": {},
-    "net10.0-ios27.2/maccatalyst-arm64": {},
-    "net10.0-ios27.2/maccatalyst-x64": {},
-    "net10.0-ios27.2/win-x64": {},
-    "net10.0-maccatalyst27.2": {
+    "net10.0-ios27.3/android-arm64": {},
+    "net10.0-ios27.3/android-x64": {},
+    "net10.0-ios27.3/iossimulator-x64": {},
+    "net10.0-ios27.3/maccatalyst-x64": {},
+    "net10.0-ios27.3/win-x64": {},
+    "net10.0-maccatalyst27.3": {
       "CommunityToolkit.Maui": {
         "type": "Direct",
         "requested": "[15.0.1, )",
@@ -1524,9 +1522,9 @@
       },
       "Microsoft.NET.ILLink.Tasks": {
         "type": "Direct",
-        "requested": "[10.0.15, )",
-        "resolved": "10.0.15",
-        "contentHash": "u0WnRcZgBZYHlVFpbe/3Adpmb9rmNJ8/fmEwqc/xjB7fFppq+gfaLJd3Sdaw+J02zV0eP/T9dneQ3Dv5jWw6bw=="
+        "requested": "[10.0.16, )",
+        "resolved": "10.0.16",
+        "contentHash": "Q9Ipt6b/cL2Kf6bxu432xjUUccvzBcsUq/4Ki8a+ZcDvs2Vz4U4jmVzt/iOKfFooEXmiLS4NQPgp/GmOny8y/Q=="
       },
       "StyleCop.Analyzers": {
         "type": "Direct",
@@ -1640,7 +1638,7 @@
       "Microsoft.Maui.Controls.Build.Tasks": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "nlx1MNJ0cilK96Ms5XV2lMv1d5Re35USbsH+TueRnyl2b8dHmPWX4BweWMFduZ+6UMZx0nVBXfVmVQOUzN6Czw==",
+        "contentHash": "+7Jg5SjRq0FvZLI2fT7HqLA01D+iywvYqFcCdJiYUO3GHh6EdQczyBvdDBjxd40OBK+taJp81ttNy/6mTYxMpQ==",
         "dependencies": {
           "Microsoft.Maui.Controls.Core": "10.0.110",
           "Microsoft.Maui.Controls.Xaml": "10.0.110"
@@ -1698,7 +1696,7 @@
       "Microsoft.Maui.Resizetizer": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "9bZazYscLysSfLG5Wg1nxiY8JgcfZbsnHVE+jvdGALPCWV8tdCRyIpjtE2PSrv+TG/TF32pc9DsmX/exD21AWg=="
+        "contentHash": "8b911sZEcqcQcJbtUaeaPJSkg+9tIbJ1Wz2s9UY13eqZFAeCgqOQbb/03kdlaV7cRTU/shS1ot52+536mlsp/g=="
       },
       "StyleCop.Analyzers.Unstable": {
         "type": "Transitive",
@@ -1709,12 +1707,11 @@
         "type": "Project"
       }
     },
-    "net10.0-maccatalyst27.2/android-arm64": {},
-    "net10.0-maccatalyst27.2/android-x64": {},
-    "net10.0-maccatalyst27.2/iossimulator-x64": {},
-    "net10.0-maccatalyst27.2/maccatalyst-arm64": {},
-    "net10.0-maccatalyst27.2/maccatalyst-x64": {},
-    "net10.0-maccatalyst27.2/win-x64": {},
+    "net10.0-maccatalyst27.3/android-arm64": {},
+    "net10.0-maccatalyst27.3/android-x64": {},
+    "net10.0-maccatalyst27.3/iossimulator-x64": {},
+    "net10.0-maccatalyst27.3/maccatalyst-x64": {},
+    "net10.0-maccatalyst27.3/win-x64": {},
     "net10.0-windows10.0.26100": {
       "CommunityToolkit.Maui": {
         "type": "Direct",
@@ -1870,7 +1867,7 @@
       "Microsoft.Maui.Controls.Build.Tasks": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "nlx1MNJ0cilK96Ms5XV2lMv1d5Re35USbsH+TueRnyl2b8dHmPWX4BweWMFduZ+6UMZx0nVBXfVmVQOUzN6Czw==",
+        "contentHash": "+7Jg5SjRq0FvZLI2fT7HqLA01D+iywvYqFcCdJiYUO3GHh6EdQczyBvdDBjxd40OBK+taJp81ttNy/6mTYxMpQ==",
         "dependencies": {
           "Microsoft.Maui.Controls.Core": "10.0.110",
           "Microsoft.Maui.Controls.Xaml": "10.0.110"
@@ -1950,7 +1947,7 @@
       "Microsoft.Maui.Resizetizer": {
         "type": "Transitive",
         "resolved": "10.0.110",
-        "contentHash": "9bZazYscLysSfLG5Wg1nxiY8JgcfZbsnHVE+jvdGALPCWV8tdCRyIpjtE2PSrv+TG/TF32pc9DsmX/exD21AWg=="
+        "contentHash": "8b911sZEcqcQcJbtUaeaPJSkg+9tIbJ1Wz2s9UY13eqZFAeCgqOQbb/03kdlaV7cRTU/shS1ot52+536mlsp/g=="
       },
       "Microsoft.Web.WebView2": {
         "type": "Transitive",
@@ -2141,35 +2138,6 @@
       }
     },
     "net10.0-windows10.0.26100/iossimulator-x64": {
-      "Microsoft.Graphics.Win2D": {
-        "type": "Transitive",
-        "resolved": "1.4.0",
-        "contentHash": "/04yyf3xEOxeBK+SXxGB6OYLjXBVuujcLQF04mREcRcBT59IMI+oDbXOZZG2c/mJL8kKFC8r3wqz6MyA6IP3oA==",
-        "dependencies": {
-          "Microsoft.WindowsAppSDK.WinUI": "1.8.260204000"
-        }
-      },
-      "Microsoft.Web.WebView2": {
-        "type": "Transitive",
-        "resolved": "1.0.3179.45",
-        "contentHash": "3pokSH5CnN0G6rGhGFo1y87inxYhNxBQ2Vdf0wlvBj99KHxQJormjDACmqRnFeUsmuNFIhWwfAL1ztq7wD5qRA=="
-      },
-      "Microsoft.WindowsAppSDK.Foundation": {
-        "type": "Transitive",
-        "resolved": "1.8.260527000",
-        "contentHash": "zS6YwSkF+0z9Dr6iDoo/Rzh2bjt7DY3sQ0HNUrakcFwofW2DQJQPZj+36sx/An4Ms4X4EIah8QC318p2kfy/6Q==",
-        "dependencies": {
-          "Microsoft.WindowsAppSDK.Base": "1.8.251216001",
-          "Microsoft.WindowsAppSDK.InteractiveExperiences": "1.8.260525001"
-        }
-      },
-      "System.Speech": {
-        "type": "Transitive",
-        "resolved": "10.0.1",
-        "contentHash": "Sra5Gv7qcZzLuQW4alVglQpnDgJiqeGmbwz8WLZa1QdqmTo4bi7FYQP5CJAzlwLDcmHrBS2L7+W6HqFT14HBTA=="
-      }
-    },
-    "net10.0-windows10.0.26100/maccatalyst-arm64": {
       "Microsoft.Graphics.Win2D": {
         "type": "Transitive",
         "resolved": "1.4.0",
